@@ -1,3 +1,6 @@
+# アプリ概要
+[[アプリ概要|アプリ概要]]
+
 # 開発メモ
 [[TesseractOCR for iOSに利用する学習データ|TesseractOCR for iOSに利用する学習データ]]
 
